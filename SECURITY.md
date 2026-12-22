@@ -36,7 +36,7 @@ Get-FileHash Mixtape-v0.55.apk -Algorithm SHA256
 
 If either one doesn't match, don't install the file. Download it again from this page, and please tell me.
 
-**Only download Mixtape from [this page](https://github.com/ABpowerMF/mixtape-releases/releases).** Copies anywhere else aren't official.
+**Only download Mixtape from [this page](https://github.com/ABpowerMF/Mixtape/releases).** Copies anywhere else aren't official.
 
 ## Reporting a security problem
 

@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABpowerMF/mixtape-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/ABpowerMF/mixtape-releases?label=latest&style=flat-square&color=111111"></a>
-  <a href="https://github.com/ABpowerMF/mixtape-releases/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ABpowerMF/mixtape-releases/total?label=downloads&style=flat-square&color=111111"></a>
+  <a href="https://github.com/ABpowerMF/Mixtape/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/ABpowerMF/Mixtape?label=latest&style=flat-square&color=111111"></a>
+  <a href="https://github.com/ABpowerMF/Mixtape/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/ABpowerMF/Mixtape/total?label=downloads&style=flat-square&color=111111"></a>
   <img alt="Android 10 or newer" src="https://img.shields.io/badge/android-10%2B-111111?style=flat-square">
   <img alt="Works on RG Rotate and AYN Thor" src="https://img.shields.io/badge/handhelds-RG%20Rotate%20%C2%B7%20AYN%20Thor-111111?style=flat-square">
   <a href="https://discord.gg/s74fs5SZYZ"><img alt="Discord" src="https://img.shields.io/badge/discord-join-111111?style=flat-square&logo=discord&logoColor=white"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ABpowerMF/mixtape-releases/releases/latest"><img src="images/download.png" alt="Download Mixtape for Android" width="320"></a>
+  <a href="https://github.com/ABpowerMF/Mixtape/releases/latest"><img src="images/download.png" alt="Download Mixtape for Android" width="320"></a>
 </p>
 
 <p align="center">
@@ -71,7 +71,7 @@ ASCII visualiser · optional tape‑stop pause effect · Last.fm scrobbling · h
 
 ## Install
 
-1. On your phone, open the **[latest release](https://github.com/ABpowerMF/mixtape-releases/releases/latest)** and download `Mixtape-vX.XX.apk`.
+1. On your phone, open the **[latest release](https://github.com/ABpowerMF/Mixtape/releases/latest)** and download `Mixtape-vX.XX.apk`.
 2. Open the file. Android asks to allow installs from your browser or file manager: allow it once.
 3. Open Mixtape and let it see your music.
 
@@ -186,11 +186,11 @@ Settings → backup saves everything to one file you can open on the new phone. 
 
 Suggestions and bug reports are very welcome. They're how Mixtape gets better.
 
-- **Found a bug?** [Report it here](https://github.com/ABpowerMF/mixtape-releases/issues/new?template=bug_report.yml). Your phone model and Mixtape version help a lot.
-- **Have an idea?** [Suggest a feature](https://github.com/ABpowerMF/mixtape-releases/issues/new?template=feature_request.yml).
+- **Found a bug?** [Report it here](https://github.com/ABpowerMF/Mixtape/issues/new?template=bug_report.yml). Your phone model and Mixtape version help a lot.
+- **Have an idea?** [Suggest a feature](https://github.com/ABpowerMF/Mixtape/issues/new?template=feature_request.yml).
 - **Quick question or just want to chat?** Join the [Discord](https://discord.gg/s74fs5SZYZ).
 
-Before opening a new issue, have a quick look at the [open ones](https://github.com/ABpowerMF/mixtape-releases/issues): someone may have asked already.
+Before opening a new issue, have a quick look at the [open ones](https://github.com/ABpowerMF/Mixtape/issues): someone may have asked already.
 
 ---
 

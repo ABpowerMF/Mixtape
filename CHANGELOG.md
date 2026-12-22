@@ -1,6 +1,6 @@
 # Changelog
 
-Every version of Mixtape for Android. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/mixtape-releases/releases).
+Every version of Mixtape for Android. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases).
 
 ## 0.55 · Song search & AYN Thor
 
