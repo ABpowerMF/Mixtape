@@ -2,6 +2,30 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## Windows 0.2.0 · Everything from the phone
+
+- Linked devices: link your phone, Rotate or Thor with a 6-digit code (or its QR), then playlists, liked songs, plays and missing songs sync whenever both are on the same Wi-Fi. Encrypted, straight between your devices, no account. Choose per device what comes over, auto sync, and whether plays count on both.
+- Listen together: the same song at the same moment with another Mixtape on your Wi-Fi (a phone or another PC). Songs only one side has stream over, get downloaded for the other, or are skipped: you choose. The other side can be a remote and add songs to the queue.
+- Equaliser with 10 bands and presets, crossfade, and tape stop (pausing slows down like a tape deck). Settings → Player & sound.
+- Karaoke: a tab in the full-screen player that turns the vocals down with a slider, and sweeps across the line being sung.
+- Translate lyrics, under each line, to the language you pick.
+- ASCII visualiser tab in the full-screen player (turn it on in Settings → Player & sound).
+- Wrapped: your year in slides (Stats → Play your Wrapped), counting your linked devices too.
+- Last.fm scrobbling (Settings → Sharing & devices).
+- The vault: hide playlists and albums behind a PIN. They also stay off your linked devices.
+- Tapes: share a playlist as a cassette picture with a QR code, and add a friend's tape from a picture or its code.
+- Library cleanup: duplicates, messy titles like “(Official Video)”, missing covers and broken files, fixed in one go (removed files go to the Recycle Bin).
+- Edit a song's tags (right-click → Edit tags), import playlist files (CSV, TXT, M3U), and back up or restore your playlists, likes, stats and settings.
+- Terminal and Rounded styles, six fonts and more accent colours.
+- About the artist: a short bio in the Now playing panel.
+
+## 0.68 · Albums your way
+
+- Complete the album: on an album (⋮ menu), Mixtape finds it on YouTube Music and downloads the songs you don't have yet into the same album. Works for Spotify albums too.
+- Remove from Albums: takes an album out of the Albums list but keeps its songs in Songs and your playlists, for when you only want one or two songs from it.
+- Importing a Spotify playlist now asks if its downloads should be sorted into albums (a folder per album, shown in Albums) or stay together as just the playlist. Change it later from the playlist's ⋮ menu.
+- Works with Mixtape for PC 0.2.0: link your PC like any other device, and listen together with it.
+
 ## 0.67 · The real songs
 
 - Downloads get the normal studio song, like on Spotify: Mixtape asks YouTube Music's own song search and picks the version with the same title, artist and length. Live and concert versions, music videos, remixes, sped-up or slowed versions and covers are skipped (unless that's the version you asked for).

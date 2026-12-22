@@ -97,12 +97,12 @@ New, and rebuilt from scratch to be light: the installer is about 3 MB.
 - Your music folders, Spotify import with auto-sync, search and download, synced lyrics, play counts and smart playlists.
 - **Desktop buddy:** the cover of what's playing floats on your desktop. Click it and the controls slide out, tap the mic for the lyrics, right-click for its menu, **Ctrl Alt M** to hide it.
 - Mini player, tray icon, media keys and the Windows media pop-up, start with Windows.
+- **Everything from the phone too:** linked devices (sync playlists, likes, plays and songs with your phone), listen together, equaliser, crossfade, tape stop, karaoke, translated lyrics, the ASCII visualiser, Wrapped, Last.fm, the vault, tapes, library cleanup, tag editing, backups, and the Terminal, Rounded and Cocoon styles.
 
 **Install:** open the **[Windows releases](https://github.com/ABpowerMF/Mixtape/releases?q=pc-v&expanded=true)**, download `Mixtape-PC-vX.X.X-setup.exe` and run it. Windows may say the app isn't signed yet: click **More info → Run anyway**.
 
 **Needs:** Windows 10 or 11. The first time you search or download, Mixtape fetches yt-dlp, ffmpeg and Deno (about 200 MB, once) from their official GitHub pages and checks them before use.
 
-Still coming to the PC version: karaoke, translate, Last.fm, Wrapped, the vault, tapes, listen together and linked devices.
 
 ---
 
@@ -130,6 +130,7 @@ Mixtape works great on Android gaming handhelds. Many people use one as a dedica
 | open an artist page | Wikipedia | the artist's photo and bio |
 | run library cleanup | iTunes Search | to look up missing song info |
 | sign in to Last.fm | Last.fm | only if you sign in, to scrobble |
+| translate lyrics (Windows) | Google Translate | only the lyric lines (on Android this happens on the phone) |
 | check for updates | GitHub (this page) | to see if there's a new version |
 | download for the first time (Windows) | GitHub | to fetch yt-dlp, ffmpeg and Deno from their official pages, checked against their published checksums |
 | listen together | your own Wi‑Fi | never the internet |
