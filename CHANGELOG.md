@@ -1,6 +1,89 @@
 # Changelog
 
-Every version of Mixtape for Android. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases).
+Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
+
+## Windows 0.1.1
+
+- Fixed: Mixtape for Windows could stop at start with "state not managed for field `state`". The windows now open only once everything they need is ready.
+
+## Windows 0.1.0 · A fresh start
+
+- Mixtape for Windows, rebuilt from scratch in Rust + Tauri: small (3 MB installer), fast, light on memory.
+- The Cocoon look: your library on the left, the page in the middle, what's playing on the right, and the album-coloured wave along the bottom.
+- Your music folders, with a log so later scans only read new or changed files.
+- Spotify import (playlists, albums, songs) with auto-sync, using the same rules as Android 0.64.
+- Search and download: type a song in the search bar and press Enter. Missing playlist songs have a "get" button, or get them all at once.
+- Synced lyrics: click a line to jump there, or paste your own.
+- Play counts, On repeat, Forgotten gems, Recently added, and your year so far.
+- Desktop buddy, mini player, tray, media keys and the Windows media pop-up, start with Windows.
+
+## 0.65
+
+- You can now remove songs from any playlist, Spotify ones too: open the playlist, ⋮ › Edit, and tap the remove button on the song. It stays out when the playlist syncs again.
+- "Update from Spotify" now says what changed ("2 added, 1 removed" or "up to date · 109 songs"), and always asks Spotify for a fresh copy of the list (Spotify's servers sometimes kept an old one for a while, so a removed song could stay).
+- Opening a Spotify playlist checks it again after 10 minutes instead of 30.
+
+## 0.64 · Better Spotify sync
+
+- Songs you remove from a playlist on Spotify now disappear from it in Mixtape too, instead of staying behind as "missing".
+- Songs you added to a Spotify playlist in Mixtape stay where you put them when it syncs (before, a sync could drop them).
+- Songs you took out of a Spotify playlist in Mixtape stay out, even though they're still on Spotify.
+- Opening a Spotify playlist checks it again if it hasn't been checked in the last half hour, so changes show up sooner (the daily check still runs too).
+
+## 0.63
+
+- Shared tapes: removed the "MIXTAPE" and "SIDE A · C-90" tags, so the cover shows clean.
+
+## 0.62 · New share tapes
+
+- Sharing a tape looks new. The grey cassette is gone; pick one of two looks (in the first-run setup, or Settings → sharing → shared tapes):
+  - Cover card: the playlist's cover fills the card, with the title and details over a dark fade at the bottom.
+  - Compact: the QR code sits beside the title with a small cover, and six songs are listed instead of three.
+- Share tape and Save image use the look you picked.
+
+## 0.61 · Frosted queue
+
+- Queue: the shuffle and repeat buttons float over the list now, instead of sitting on a black bar. The songs scroll underneath and blur gradually towards the bottom, sharp higher up, frosted behind the buttons (Android 13 and newer; older phones get a soft dark fade instead).
+
+## 0.60 · The wave follows you
+
+- Fixed: the wave kept the old song's colours after skipping until you left the player. It now changes colour as soon as the next song starts, on every screen.
+- In the player, scrolling down to "About the artist" lifts the wave with the seek bar, like the tide coming in, so the artist part sits on the coloured water. Scroll back up and it settles back where it was.
+
+## 0.59 · Player opens from the mini player
+
+- Tapping the mini player now grows it into the full player in one smooth move, like Apple Music: the card expands to fill the screen and the cover flies from the small spot up to the big one. Closing the player shrinks it back into the mini player. Works in every style with a mini player (on the RG Rotate and the Thor the player still slides up). Follows your Animations setting.
+
+## 0.58 · Smoother tabs
+
+- Switching tabs slides the pages sideways, like on an iPhone: the new tab comes in from the side it sits on in the tab bar, the old one drifts out and fades. In the Cocoon style the tab pill grows and fades across at the same time.
+- Cocoon on phones: the playlists page is less crowded. Three bigger tiles a row with more space between them, a "playlists" heading, and Import from Spotify and New playlist side by side on their own row.
+- Linked devices: the code screens are centred (on the RG Rotate they sat to the left), and the number pad is a bit shorter so it fits above the button bar.
+
+## 0.57 · Cocoon on phones
+
+- The Cocoon style now works on normal phones, made for touch (Settings → look → style → Cocoon):
+  - The tabs sit in a floating bar at the bottom, where your thumb is, with a glass mini player right above it (cover, play / pause, next, and a thin progress line).
+  - Each tab gets a big title at the top, with a button for linked devices.
+  - Settings sections are a row of pills along the top instead of a list down the side.
+  - No console button hints on a phone. They come back by themselves when you connect a controller (A / B / X / Y on the buttons, L / R on the tab bar). Settings → style → button hints: auto, always or never.
+  - The RG Rotate and the Thor keep their console layout.
+- The wave at the bottom of the Cocoon style now takes the colours of the cover that's playing, and moves: a very slow drift while paused, a little faster while music plays, rising and falling with the loud and quiet parts of the song. Settings → style: wave in album colours on or off, and wave movement: with the music, a slow drift only, or still. With animations turned off on the phone, the wave stays still.
+- Mixtape's page moved to github.com/ABpowerMF/Mixtape. Old links and updates from older versions still work.
+
+## 0.56 · Linked devices
+
+- Linked devices (Settings → sharing → linked devices): link your phone with another Mixtape — an RG Rotate, a Thor, a second phone — and they stay in sync.
+  - Link them once: one shows a 6-digit code (and a QR), the other types it or scans it. Both need Mixtape open on the same Wi-Fi.
+  - They get the same playlists, albums and liked songs. Change a playlist on one and the other follows; if both changed it, nothing gets lost (it keeps the songs from both).
+  - Songs the other device is missing get copied over: everything, only the playlists and albums you pick, or none (playlists only).
+  - Plays on either device count on both, so stats and Wrapped show all your listening.
+  - Syncs by itself whenever both are open on the same Wi-Fi (or tap sync now). Auto sync, plays, liked songs and the vault can each be turned off per device.
+  - The vault stays on each device unless you turn on vault sync, and even then it only syncs while the vault is open on both.
+  - Private: everything goes straight between your two devices, encrypted. No account and no cloud. The code is never sent over the network (both devices just prove they know it), runs out after 5 minutes, and changes after 3 wrong tries.
+- New installs start with a short setup instead of the tour: your name, colours, style and font, download quality, player extras, and which music counts. Every choice shows right away. Run it again or watch the tour from Settings → about.
+- Black & white is the new default look for new installs. If you were already on the green default, it stays green.
+- Library cleanup uses less battery: it keeps a log of the files it already checked, and only opens new or changed files instead of the whole library every time.
 
 ## 0.55 · Song search & AYN Thor
 

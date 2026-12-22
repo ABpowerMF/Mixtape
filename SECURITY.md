@@ -34,6 +34,16 @@ shasum -a 256 Mixtape-v0.55.apk
 Get-FileHash Mixtape-v0.55.apk -Algorithm SHA256
 ```
 
+### Windows
+
+The Windows installer (`Mixtape-PC-vX.X.X-setup.exe`) is built by GitHub Actions the same way. It isn't code-signed yet, so Windows shows an "unknown publisher" warning: check the checksum instead. Each Windows release lists it and attaches a `.sha256` file:
+
+```powershell
+Get-FileHash Mixtape-PC-v0.1.1-setup.exe -Algorithm SHA256
+```
+
+The download tools Mixtape for Windows fetches the first time (yt-dlp, ffmpeg, Deno) come only from their official GitHub releases, and Mixtape checks each one against its published SHA-256 checksum before using it.
+
 If either one doesn't match, don't install the file. Download it again from this page, and please tell me.
 
 **Only download Mixtape from [this page](https://github.com/ABpowerMF/Mixtape/releases).** Copies anywhere else aren't official.
