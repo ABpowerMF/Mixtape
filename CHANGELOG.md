@@ -2,6 +2,20 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## 0.67 · The real songs
+
+- Downloads get the normal studio song, like on Spotify: Mixtape asks YouTube Music's own song search and picks the version with the same title, artist and length. Live and concert versions, music videos, remixes, sped-up or slowed versions and covers are skipped (unless that's the version you asked for).
+- The explicit (uncensored) version is picked when there is one, for songs and albums. Album search no longer shows the clean copy of an album that has an explicit one.
+
+## Windows 0.1.3 · The real songs, and full albums
+
+- Downloads get the normal studio song, like on Spotify: Mixtape asks YouTube Music's own song search and picks the version with the same title, artist and length. Live and concert versions, music videos, remixes, sped-up or slowed versions and covers are skipped (unless that's the version you asked for).
+- The explicit (uncensored) version is picked when there is one, for songs and albums. Search shows an E on explicit songs and albums, and leaves out the clean copy of an album that has an explicit one.
+- Complete the album: on an album page (or right-click it in your library), Mixtape downloads the songs of that album you don't have yet, into the same album.
+- Remove from Albums: keeps an album's songs in your playlists and All songs, but out of the Albums section (handy when you only want one or two songs from it). Settings → Library & folders puts them back.
+- Importing a Spotify playlist asks where the songs you download for it go: as albums in your library, or just the playlist. You can change it later from the playlist's ⋯ menu.
+- Songs from the same album group together even when some have featured artists.
+
 ## 0.66 · Albums are back
 
 - Searching for an album in the Download tab finds albums again (it came back empty). Mixtape now asks YouTube Music's own search for albums, the same one its website uses, and downloads the album you pick song by song into its own folder. "Download the album" from the player uses it too.
