@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & chat (Discord)
+    url: https://discord.gg/s74fs5SZYZ
+    about: Quick questions, help getting started, or just to hang out.
+  - name: Is my download genuine?
+    url: https://github.com/ABpowerMF/mixtape-releases/blob/main/SECURITY.md
+    about: How to check the signing key and checksum of an APK.

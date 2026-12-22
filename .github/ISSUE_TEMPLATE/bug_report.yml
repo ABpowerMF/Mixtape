@@ -1,0 +1,89 @@
+name: Bug report
+description: Something doesn't work the way it should.
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time! The more detail, the faster it gets fixed.
+  - type: input
+    id: version
+    attributes:
+      label: Mixtape version
+      description: Settings → about (or the version on the release you installed).
+      placeholder: "0.55"
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: "Pixel 8 / Galaxy S23 / RG Rotate / AYN Thor"
+    validations:
+      required: true
+  - type: dropdown
+    id: android
+    attributes:
+      label: Android version
+      options:
+        - Android 16
+        - Android 15
+        - Android 14
+        - Android 13
+        - Android 12
+        - Android 11
+        - Android 10
+        - Not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where in the app?
+      options:
+        - Playing music
+        - Library / playlists
+        - Spotify import or sync
+        - Search & downloads
+        - Lyrics / karaoke
+        - Tapes / QR codes
+        - Listen together
+        - Vault
+        - Last.fm
+        - Updates
+        - RG Rotate
+        - AYN Thor
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can I make it happen?
+      description: The steps, one per line.
+      placeholder: |
+        1. Open a playlist
+        2. Tap Download missing
+        3. …
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or a screen recording
+      description: Drag them in here. Optional, but they help a lot.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you send
+      options:
+        - label: I'm on the latest version of Mixtape.
+          required: true
+        - label: I looked through the open issues and this one isn't there yet.
+          required: true

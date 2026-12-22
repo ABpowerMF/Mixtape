@@ -1,0 +1,44 @@
+name: Feature idea
+description: Something you'd like Mixtape to do.
+title: "[Idea] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ideas are very welcome. Plenty of Mixtape's features started as someone's suggestion.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should Mixtape do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What are you trying to do that's hard or impossible right now?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of the app?
+      options:
+        - Player
+        - Library / playlists
+        - Spotify import or sync
+        - Search & downloads
+        - Lyrics / karaoke
+        - Sharing / listen together
+        - Look & themes
+        - Handhelds (RG Rotate, AYN Thor…)
+        - Something new
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: Examples, sketches or other apps that do this
+      description: Optional. Drag images in here.
