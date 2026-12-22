@@ -2,6 +2,14 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## 0.66 · Albums are back
+
+- Searching for an album in the Download tab finds albums again (it came back empty). Mixtape now asks YouTube Music's own search for albums, the same one its website uses, and downloads the album you pick song by song into its own folder. "Download the album" from the player uses it too.
+
+## Windows 0.1.2 · Albums
+
+- Searching for an album finds albums now (the Albums results were empty). They come from YouTube Music's own search, with the year, and "get all" downloads the whole album into its own folder with track numbers.
+
 ## Windows 0.1.1
 
 - Fixed: Mixtape for Windows could stop at start with "state not managed for field `state`". The windows now open only once everything they need is ready.
