@@ -2,6 +2,11 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## Windows 0.2.7
+
+- Update in the app: when a new version is out, press Update. Mixtape downloads it, checks it against its published checksum, closes, installs over itself (no uninstalling) and opens again. Your music, playlists and settings stay.
+- Fixed buttons in Settings that did nothing since 0.2.2 (outside Player & sound): cleanup, vault PIN, backups, Last.fm, Listen together and more.
+
 ## Windows 0.2.6
 
 - Translate works for whole songs: long lyrics went to Google in one go, which it turned down ("error decoding response body"). They now go in small pieces, and if Google's first way in says no, Mixtape tries a second one.
