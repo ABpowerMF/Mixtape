@@ -2,6 +2,12 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## Windows 0.2.2
+
+- Clicking a song plays that song. With shuffle on it used to play a random one instead, like pressing skip.
+- Hover over a song and its number turns into a play button (pause on the song that's playing). Ctrl-click or Shift-click to pick several songs.
+- The equaliser has its own button in the player bar, next to the queue: presets, the 10 bands and crossfade in a pop-up. The button lights up when the equaliser is on.
+
 ## Windows 0.2.1
 
 - "Complete the album" goes away once you have the whole album. Mixtape checks quietly when you open an album, so it also hides on albums you already finished.
