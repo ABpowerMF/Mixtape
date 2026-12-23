@@ -2,6 +2,11 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## Windows 0.2.1
+
+- "Complete the album" goes away once you have the whole album. Mixtape checks quietly when you open an album, so it also hides on albums you already finished.
+- Completing an album also fixes the track numbers of the songs you already had, so the album plays in the right order.
+
 ## Windows 0.2.0 · Everything from the phone
 
 - Linked devices: link your phone, Rotate or Thor with a 6-digit code (or its QR), then playlists, liked songs, plays and missing songs sync whenever both are on the same Wi-Fi. Encrypted, straight between your devices, no account. Choose per device what comes over, auto sync, and whether plays count on both.
