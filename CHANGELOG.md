@@ -2,6 +2,11 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## Windows 0.2.4
+
+- The volume slider works again. Since 0.2.0 the sound goes through the equaliser, and the volume wasn't being applied there; dragging the slider also redrew it under your mouse.
+- Scroll over the volume slider to turn it up or down.
+
 ## Windows 0.2.3
 
 - Drag songs up and down the queue to change the order: in the Queue panel, in "Next in queue" under Now playing, and in the full-screen player's Queue tab. Grab a song anywhere (a grip shows when you point at it) and let go where you want it.
