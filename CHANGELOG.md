@@ -2,6 +2,11 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## Windows 0.2.5
+
+- Dragging a song in the queue and scrolling at the same time: the song now stays under your mouse instead of being left behind.
+- Hold a song near the top or bottom of the queue and the list scrolls by itself, so you can take a song far up or down.
+
 ## Windows 0.2.4
 
 - The volume slider works again. Since 0.2.0 the sound goes through the equaliser, and the volume wasn't being applied there; dragging the slider also redrew it under your mouse.
