@@ -2,6 +2,10 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## Windows 0.2.6
+
+- Translate works for whole songs: long lyrics went to Google in one go, which it turned down ("error decoding response body"). They now go in small pieces, and if Google's first way in says no, Mixtape tries a second one.
+
 ## Windows 0.2.5
 
 - Dragging a song in the queue and scrolling at the same time: the song now stays under your mouse instead of being left behind.
