@@ -2,6 +2,17 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## Windows 0.2.8
+
+- Import from Spotify now gives you the choice: paste a link (no account, like before) or log in with Spotify. Logging in lists all your playlists in one place, private ones and your Liked Songs too; tick the ones you want.
+- Spotify only lets each developer app have 5 people, so you make your own free Spotify app once (needs Premium, about two minutes) and paste its Client ID. Mixtape shows the steps. The same Client ID works in Mixtape on your phone.
+- Playlists from your account keep syncing through your login, so private ones stay up to date too. Settings → Sharing & devices → Spotify account to log out.
+
+## 0.69 · Log in or paste a link
+
+- Import now shows both choices: paste a Spotify link (no account needed), or log in with Spotify to see all your playlists, private ones and your Liked Songs too. Logging in used to be folded away; now it's right there with the steps.
+- The same Spotify Client ID works in Mixtape for PC 0.2.8, which can log in too now.
+
 ## Windows 0.2.7
 
 - Update in the app: when a new version is out, press Update. Mixtape downloads it, checks it against its published checksum, closes, installs over itself (no uninstalling) and opens again. Your music, playlists and settings stay.

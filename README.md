@@ -50,6 +50,7 @@
 - Plays the music already on your phone, fully offline.
 - **Import any Spotify playlist or album** by pasting its link. You don't need a Spotify account or Premium. Mixtape matches every song to your files and shows you what's missing.
 - **Auto-sync** keeps imported playlists up to date when they change on Spotify.
+- **Or log in with Spotify** (your choice, on phone and PC) to see all your playlists in one list, private ones and your Liked Songs too. Spotify only allows 5 people per developer app, so you make your own free one once (needs Premium) and paste its Client ID; the same one works on your phone and PC.
 - **Library cleanup** finds duplicates, songs without a cover, messy names like "(Official Video)" and files that won't play, and fixes them.
 
 ### Find what's missing
@@ -126,6 +127,7 @@ Mixtape works great on Android gaming handhelds. Many people use one as a dedica
 |---|---|---|
 | search for or download a song | YouTube, YouTube Music | to find and fetch the version you picked |
 | import or sync a playlist | Spotify's public web pages | to read the playlist (a public helper file on code.thetadev.de lets it do this without your login) |
+| log in with Spotify (optional) | Spotify's login page and Web API, with your own app's Client ID | only to read your playlists and Liked Songs; Mixtape can't change anything on your account |
 | open lyrics | lrclib.net | free, open lyrics database |
 | open an artist page | Wikipedia | the artist's photo and bio |
 | run library cleanup | iTunes Search | to look up missing song info |
