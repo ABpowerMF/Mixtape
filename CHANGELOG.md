@@ -2,6 +2,13 @@
 
 Every version of Mixtape. The newest is at the top, and each one is on the [releases page](https://github.com/ABpowerMF/Mixtape/releases). Android versions are numbered 0.xx; Windows versions say Windows.
 
+## 0.70 · Four fixes
+
+- Swipe a song to the right to add it to the queue works again, from anywhere on the song. It only counted from the very left edge, which Android's back gesture was taking.
+- The "PLAYLIST" tag above a playlist's name is gone.
+- FLAC is back in the first-run setup's download quality (it was always in Settings, but setup left it out).
+- Scan a tape: the camera view is in the middle of the screen now.
+
 ## Windows 0.2.8
 
 - Import from Spotify now gives you the choice: paste a link (no account, like before) or log in with Spotify. Logging in lists all your playlists in one place, private ones and your Liked Songs too; tick the ones you want.
